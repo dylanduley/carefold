@@ -1,0 +1,36 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --color-brand-50: #eef0ff;
+  --color-brand-100: #e0e3ff;
+  --color-brand-200: #c7cbfe;
+  --color-brand-300: #a5a8fc;
+  --color-brand-400: #8682f8;
+  --color-brand-500: #6d63f1;
+  --color-brand-600: #5b47e5;
+  --color-brand-700: #4d39ca;
+  --color-brand-800: #3f30a3;
+
+  --color-ink: #1f1b4d;
+}
+
+body {
+  @apply bg-slate-50 text-slate-800 antialiased;
+}
+
+.login-bg {
+  background-color: #8b7cf6;
+  background-image: url("./assets/login-bg.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.table-scroll {
+  scrollbar-width: none;
+}
+
+.table-scroll::-webkit-scrollbar {
+  display: none;
+}
